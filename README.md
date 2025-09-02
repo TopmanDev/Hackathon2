@@ -1,3 +1,5 @@
+Access the website through https://ai-powered-mood-jour-r17i.bolt.host/
+
 # AI-Powered Mood Journal
 
 A beautiful, modern mood tracking application with AI-powered sentiment analysis.
