@@ -15,4 +15,4 @@ How it Works:
 Why it's Fit for Beginners: 
 "Zero Al math just API calls Teaches full CRUD (Create/Read/Update/Delete) with MySQL Visual feedback (charts) = instant gratification
 
-Access the website through https://ai-powered-mood-jour-r17i.bolt.host/
+
